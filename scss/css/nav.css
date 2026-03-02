@@ -1,0 +1,6 @@
+.nav__list {
+  display: flex;
+  -moz-column-gap: 40px;
+       column-gap: 40px;
+  align-items: center;
+}/*# sourceMappingURL=nav.css.map */
